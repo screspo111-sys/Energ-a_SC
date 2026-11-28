@@ -1,6 +1,6 @@
 # Ecuador — generación unificada
 
-Última actualización (local America/Guayaquil): **2026-11-28 06:51:22 -05**
+Última actualización (local America/Guayaquil): **2026-11-28 15:08:57 -05**
 
 ## Archivos
 
@@ -25,11 +25,11 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
 ```json
 {
   "CELEC_SUR_ORDS": {
-    "n_rows": 1710,
+    "n_rows": 1755,
     "requests_ok": 75,
     "requests_total": 75,
     "fecha_min": "2026-11-14T01:00:00-05:00",
-    "fecha_max": "2026-11-28T06:00:00-05:00",
+    "fecha_max": "2026-11-28T15:00:00-05:00",
     "failures": [],
     "plants": [
       "MAZAR",
@@ -69,15 +69,15 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
     "reason": "Page is Plotly-embedded (binary y/customdata); no stable public tabular API. Skipped numeric ingest; HTML snapshot optional.",
     "errors": [],
     "http_status": 200,
-    "bytes": 266309,
-    "sha256": "7b22d1bad9d8c177ab362cf1388363b4aaac86a994a9af1066b5387d5b605a19",
-    "fetched_at_local": "2026-11-28T06:51:22-05:00",
+    "bytes": 266438,
+    "sha256": "a554fb6bdd27d67974ff04a1c0e317fd9c0b8551c381979b700928858c75f082",
+    "fetched_at_local": "2026-11-28T15:08:57-05:00",
     "n_rows": 1
   }
 }
 ```
 
-Total filas unificadas: **12358**
+Total filas unificadas: **12404**
 
 ## Refresh diario
 
