@@ -2,10 +2,10 @@
  "rotulo": "Estimación propia, no oficial",
  "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
  "coeficientes": {
-  "a": 465.2325209783601,
-  "b_cota": -0.2119835052538265,
-  "b_ln_q7": -2.643594730630216,
-  "b_ln_exp30": -1.5180501857782398
+  "a": 465.23252097835984,
+  "b_cota": -0.2119835052538264,
+  "b_ln_q7": -2.643594730630214,
+  "b_ln_exp30": -1.5180501857782407
  },
  "periodos_apagon": [
   {
