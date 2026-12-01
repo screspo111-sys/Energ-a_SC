@@ -1,7 +1,7 @@
 {
  "titulo": "Días estimados hasta que Mazar llegue a la cota crítica (2115 m s.n.m.)",
  "rotulo": "Estimación propia, no oficial",
- "generado": "2026-11-30T06:40-05:00",
+ "generado": "2026-11-30T21:11-05:00",
  "escenario_kpi": "actual",
  "dias": 3,
  "fecha": "2026-12-03",
@@ -11,8 +11,8 @@
  "fecha_2115": "2026-12-03",
  "dias_mazar_min": 79,
  "fecha_mazar_min": "2027-02-17",
- "dias_deficit": 79,
- "fecha_deficit": "2027-02-17",
+ "dias_deficit": 4,
+ "fecha_deficit": "2026-12-04",
  "semaforo": "rojo",
  "regla_semaforo": "Color según los días hasta que Mazar llegue a 2115 m (escenario caudal actual). Verde >60 d, amarillo 30–60 d, rojo <30 d.",
  "semaforo_prudente": "rojo",
@@ -49,10 +49,10 @@
   "rotulo": "Estimación propia, no oficial",
   "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
   "coeficientes": {
-   "a": 464.21285563315854,
-   "b_cota": -0.21152531151029932,
-   "b_ln_q7": -2.667821109238581,
-   "b_ln_exp30": -1.4870745435738453
+   "a": 464.21285563315877,
+   "b_cota": -0.2115253115102994,
+   "b_ln_q7": -2.6678211092385826,
+   "b_ln_exp30": -1.487074543573845
   },
   "periodos_apagon": [
    {
@@ -138,11 +138,11 @@
   "tendencia_cota_m_dia_14d": -0.47,
   "dias_a_min_por_tendencia": 38,
   "dias_a_2115_por_tendencia": 2,
-  "fecha_cenace": "2026-11-27",
-  "demanda_base_MWh_dia": 99504,
-  "termica_actual_MWh_dia": 27461,
+  "fecha_cenace": "2026-11-29",
+  "demanda_base_MWh_dia": 98905,
+  "termica_actual_MWh_dia": 27977,
   "termica_max_supuesta_MWh_dia": 33270,
-  "holgura_termica_MWh_dia": 5809,
+  "holgura_termica_MWh_dia": 5293,
   "demanda_punta_max_MW": 5634.849999999999
  },
  "escenarios": {
@@ -153,8 +153,8 @@
    "fecha_2115": "2026-12-03",
    "dias_mazar_min": 79,
    "fecha_mazar_min": "2027-02-17",
-   "dias_deficit": 79,
-   "fecha_deficit": "2027-02-17"
+   "dias_deficit": 4,
+   "fecha_deficit": "2026-12-04"
   },
   "seco": {
    "nombre": "Seco (P10)",
@@ -163,8 +163,8 @@
    "fecha_2115": "2026-12-03",
    "dias_mazar_min": 44,
    "fecha_mazar_min": "2027-01-13",
-   "dias_deficit": 4,
-   "fecha_deficit": "2026-12-04"
+   "dias_deficit": 2,
+   "fecha_deficit": "2026-12-02"
   },
   "estiaje_2024": {
    "nombre": "Réplica estiaje 2024",
@@ -173,8 +173,8 @@
    "fecha_2115": "2026-12-03",
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 4,
-   "fecha_deficit": "2026-12-04"
+   "dias_deficit": 2,
+   "fecha_deficit": "2026-12-02"
   },
   "normal": {
    "nombre": "Normal (P50)",
@@ -183,8 +183,8 @@
    "fecha_2115": "2026-12-03",
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 4,
-   "fecha_deficit": "2026-12-04"
+   "dias_deficit": 2,
+   "fecha_deficit": "2026-12-02"
   },
   "humedo": {
    "nombre": "Húmedo (P85)",
@@ -193,8 +193,8 @@
    "fecha_2115": "2026-12-03",
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 8,
-   "fecha_deficit": "2026-12-08"
+   "dias_deficit": 4,
+   "fecha_deficit": "2026-12-04"
   }
  },
  "referencia_externa": {
@@ -238,7 +238,7 @@
   },
   {
    "clave": "k_molino_sopladora",
-   "valor": 237.69918342810018,
+   "valor": 237.69918142012583,
    "unidad": "MWh/día por m3/s",
    "tipo": "ESTIMADO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
@@ -270,11 +270,11 @@
   },
   {
    "clave": "resto_hidro_actual",
-   "valor": 53813.0,
+   "valor": 48812.0,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
-   "nota": "Hidráulica SNI − Paute − Sopladora − Mazar, día 2026-11-27 (incluye Coca Codo 15553 MWh)"
+   "nota": "Hidráulica SNI − Paute − Sopladora − Mazar, día 2026-11-29 (incluye Coca Codo 14398 MWh)"
   },
   {
    "clave": "resto_hidro_mensual_hist",
@@ -294,11 +294,11 @@
   },
   {
    "clave": "termica_actual",
-   "valor": 27461.0,
+   "valor": 27977.0,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
-   "nota": "día 2026-11-27"
+   "nota": "día 2026-11-29"
   },
   {
    "clave": "importacion_disponible",
@@ -310,7 +310,7 @@
   },
   {
    "clave": "renovable_no_conv",
-   "valor": 449.0,
+   "valor": 691.0,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
@@ -318,7 +318,7 @@
   },
   {
    "clave": "minas_san_francisco",
-   "valor": 5343.0,
+   "valor": 2272.0,
    "unidad": "MWh/día",
    "tipo": "DATO (incluido en resto hidro)",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
@@ -326,11 +326,11 @@
   },
   {
    "clave": "demanda_base",
-   "valor": 99503.85185185185,
+   "valor": 98905.31034482758,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
-   "nota": "Media del mes a la fecha (hasta 2026-11-27), producción − exportación"
+   "nota": "Media del mes a la fecha (hasta 2026-11-29), producción − exportación"
   },
   {
    "clave": "estacionalidad_demanda",
@@ -342,7 +342,7 @@
   },
   {
    "clave": "crecimiento_demanda_anual",
-   "valor": 0.05216943043915068,
+   "valor": 0.0458403580985387,
    "unidad": "fracción/año",
    "tipo": "ESTIMADO",
    "fuente": "CENACE Info Operativa vs indicadores",
