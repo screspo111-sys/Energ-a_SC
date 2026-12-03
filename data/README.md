@@ -1,6 +1,6 @@
 # Ecuador — generación unificada
 
-Última actualización (local America/Guayaquil): **2026-12-02 11:12:03 -05**
+Última actualización (local America/Guayaquil): **2026-12-03 13:13:46 -05**
 
 ## Archivos
 
@@ -25,11 +25,11 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
 ```json
 {
   "CELEC_SUR_ORDS": {
-    "n_rows": 1735,
+    "n_rows": 1745,
     "requests_ok": 75,
     "requests_total": 75,
-    "fecha_min": "2026-11-18T01:00:00-05:00",
-    "fecha_max": "2026-12-02T11:00:00-05:00",
+    "fecha_min": "2026-11-19T01:00:00-05:00",
+    "fecha_max": "2026-12-03T13:00:00-05:00",
     "failures": [],
     "plants": [
       "MAZAR",
@@ -51,8 +51,15 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
     "fecha_max": "2026-09-01T00:00:00-05:00"
   },
   "ARCONEL_BNEE": {
-    "ok": false,
-    "error": "HTTPSConnectionPool(host='arconel.gob.ec', port=443): Max retries exceeded with url: /balance-nacional-de-energia-electrica/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='arconel.gob.ec', port=443) at 0x78f58a791b50>, 'Connection to arconel.gob.ec timed out. (connect timeout=60)'))"
+    "fuente": "ARCONEL_BNEE",
+    "url": "https://arconel.gob.ec/wp-content/uploads/downloads/2026/12/BNEE_septiembre_2026_rev.xls",
+    "path": "/home/runner/work/Energ-a_SC/Energ-a_SC/raw/BNEE_septiembre_2026_rev.xls",
+    "page": "https://arconel.gob.ec/balance-nacional-de-energia-electrica/",
+    "ok": true,
+    "errors": [],
+    "titulo": "Balance Nacional de Energía Eléctrica (BNEE) - Año móvil con corte a septiembre 2026 (1)",
+    "corte": "septiembre_2026",
+    "n_rows": 70
   },
   "CENACE_InfoOperativa": {
     "fuente": "CENACE_InfoOperativa",
@@ -62,15 +69,15 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
     "reason": "Page is Plotly-embedded (binary y/customdata); no stable public tabular API. Skipped numeric ingest; HTML snapshot optional.",
     "errors": [],
     "http_status": 200,
-    "bytes": 266264,
-    "sha256": "b8124948d06b1ae15b1584edd5f4ff77f5efab85439b910ea62bc71793696925",
-    "fetched_at_local": "2026-12-02T11:12:03-05:00",
+    "bytes": 266106,
+    "sha256": "f1eecf5345ef22518674e968793295d0e92e172b517b4018aeec9420ecdf940c",
+    "fetched_at_local": "2026-12-03T13:13:45-05:00",
     "n_rows": 1
   }
 }
 ```
 
-Total filas unificadas: **12872**
+Total filas unificadas: **13073**
 
 ## Refresh diario
 

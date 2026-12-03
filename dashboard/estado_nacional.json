@@ -1,33 +1,33 @@
 {
  "rotulo": "Datos públicos; SCADA preliminar de CENACE (sujeto a revisión)",
- "generado": "2026-12-02T11:12-05:00",
- "fecha_dia_operativo": "2026-11-30",
+ "generado": "2026-12-03T13:14-05:00",
+ "fecha_dia_operativo": "2026-12-01",
  "fuente_diaria": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
- "consultado": "2026-12-02T11:12:00-05:00",
+ "consultado": "2026-12-03T13:14:00-05:00",
  "generacion_MWh": {
   "hidraulica": {
-   "MWh": 72038.0,
-   "pct": 71.68
+   "MWh": 74560.0,
+   "pct": 72.12
   },
   "termica": {
-   "MWh": 28100.0,
-   "pct": 27.96,
+   "MWh": 28344.0,
+   "pct": 27.42,
    "detalle": {
-    "combustibles_liquidos_MCI_turbovapor": 24942.0,
-    "gas_natural": 3158.0
+    "combustibles_liquidos_MCI_turbovapor": 25232.0,
+    "gas_natural": 3112.0
    }
   },
   "renovable_no_convencional": {
-   "MWh": 362.0,
-   "pct": 0.36,
+   "MWh": 440.0,
+   "pct": 0.43,
    "nota": "CENACE publica a diario solo el total RNC (eólica+solar+biomasa+biogás)."
   },
   "desglose_RNC_estimado_dia_MWh": {
    "valores": {
-    "eolica": 134,
-    "fotovoltaica": 18,
-    "biomasa": 182,
-    "biogas": 28
+    "eolica": 163,
+    "fotovoltaica": 22,
+    "biomasa": 222,
+    "biogas": 33
    },
    "metodo": "Total RNC del día × participación de cada tecnología en 2026-09 (CENACE indicadores). ESTIMADO, no dato diario.",
    "mes_referencia": "2026-09",
@@ -50,21 +50,21 @@
     }
    }
   },
-  "importacion": 0.0,
-  "exportacion": 0.0,
-  "produccion_total_incl_importacion": 100501.0
+  "importacion": 41.0,
+  "exportacion": 36.0,
+  "produccion_total_incl_importacion": 103386.0
  },
  "demanda": {
-  "energia_MWh": 100501.0,
+  "energia_MWh": 103350.0,
   "definicion": "Producción total (incluye importación) − exportación",
-  "max_MW": 5106.96,
-  "hora_max": "19:30",
-  "min_MW": 3275.8899999999994
+  "max_MW": 5210.99,
+  "hora_max": "20:00",
+  "min_MW": 3428.9399999999996
  },
  "estatal_vs_privada": {
   "diario": {
-   "hidro_CELEC_identificada_MWh": 46795.0,
-   "pct_produccion": 46.56,
+   "hidro_CELEC_identificada_MWh": 48809.0,
+   "pct_produccion": 47.21,
    "centrales": [
     "Coca Codo",
     "Paute",
@@ -115,80 +115,80 @@
    "Nacional (Renovable + No Renovable)": {
     "potencia_nominal_total_MW": 9430.99,
     "potencia_nominal_SNI_MW": 7964.7,
-    "produccion_anio_movil_GWh": 41265.7,
-    "produccion_anio_movil_SNI_GWh": 36730.6
+    "produccion_anio_movil_GWh": 41698.8,
+    "produccion_anio_movil_SNI_GWh": 37140.2
    },
    "Renovable": {
     "potencia_nominal_total_MW": 5641.31,
     "potencia_nominal_SNI_MW": 5628.79,
-    "produccion_anio_movil_GWh": 29661.2,
-    "produccion_anio_movil_SNI_GWh": 29648.9
+    "produccion_anio_movil_GWh": 29740.5,
+    "produccion_anio_movil_SNI_GWh": 29727.8
    },
    "Hidráulica": {
     "potencia_nominal_total_MW": 5373.86,
     "potencia_nominal_SNI_MW": 5370.66,
-    "produccion_anio_movil_GWh": 29007.4,
-    "produccion_anio_movil_SNI_GWh": 29002.1
+    "produccion_anio_movil_GWh": 29103.2,
+    "produccion_anio_movil_SNI_GWh": 29097.3
    },
    "Eólica": {
     "potencia_nominal_total_MW": 71.15,
     "potencia_nominal_SNI_MW": 66.5,
-    "produccion_anio_movil_GWh": 205.0,
-    "produccion_anio_movil_SNI_GWh": 203.4
+    "produccion_anio_movil_GWh": 204.8,
+    "produccion_anio_movil_SNI_GWh": 203.3
    },
    "Fotovoltaica": {
     "potencia_nominal_total_MW": 29.13,
     "potencia_nominal_SNI_MW": 24.46,
-    "produccion_anio_movil_GWh": 38.8,
+    "produccion_anio_movil_GWh": 38.9,
     "produccion_anio_movil_SNI_GWh": 33.6
    },
    "Biomasa": {
     "potencia_nominal_total_MW": 156.05,
     "potencia_nominal_SNI_MW": 156.05,
-    "produccion_anio_movil_GWh": 355.6,
-    "produccion_anio_movil_SNI_GWh": 355.6
+    "produccion_anio_movil_GWh": 339.1,
+    "produccion_anio_movil_SNI_GWh": 339.1
    },
    "Biogas": {
     "potencia_nominal_total_MW": 11.12,
     "potencia_nominal_SNI_MW": 11.12,
-    "produccion_anio_movil_GWh": 54.3,
-    "produccion_anio_movil_SNI_GWh": 54.3
+    "produccion_anio_movil_GWh": 54.5,
+    "produccion_anio_movil_SNI_GWh": 54.5
    },
    "No Renovable": {
     "potencia_nominal_total_MW": 3789.69,
     "potencia_nominal_SNI_MW": 2335.91,
-    "produccion_anio_movil_GWh": 11604.5,
-    "produccion_anio_movil_SNI_GWh": 7081.8
+    "produccion_anio_movil_GWh": 11958.3,
+    "produccion_anio_movil_SNI_GWh": 7412.4
    },
    "MCI": {
     "potencia_nominal_total_MW": 2368.85,
     "potencia_nominal_SNI_MW": 1054.75,
-    "produccion_anio_movil_GWh": 8036.1,
-    "produccion_anio_movil_SNI_GWh": 3881.8
+    "produccion_anio_movil_GWh": 8215.8,
+    "produccion_anio_movil_SNI_GWh": 4041.1
    },
    "Turbogas": {
     "potencia_nominal_total_MW": 960.71,
     "potencia_nominal_SNI_MW": 836.66,
-    "produccion_anio_movil_GWh": 1678.5,
-    "produccion_anio_movil_SNI_GWh": 1318.5
+    "produccion_anio_movil_GWh": 1824.8,
+    "produccion_anio_movil_SNI_GWh": 1462.5
    },
    "Turbovapor": {
     "potencia_nominal_total_MW": 460.13,
     "potencia_nominal_SNI_MW": 444.5,
-    "produccion_anio_movil_GWh": 1889.9,
-    "produccion_anio_movil_SNI_GWh": 1881.5
+    "produccion_anio_movil_GWh": 1917.8,
+    "produccion_anio_movil_SNI_GWh": 1908.8
    },
    "Importación": {
     "potencia_nominal_total_MW": 650.0,
     "potencia_nominal_SNI_MW": 650.0,
-    "produccion_anio_movil_GWh": 522.1,
-    "produccion_anio_movil_SNI_GWh": 522.1
+    "produccion_anio_movil_GWh": 506.3,
+    "produccion_anio_movil_SNI_GWh": 506.3
    },
    "Colombia": {
     "potencia_nominal_total_MW": 540.0,
     "potencia_nominal_SNI_MW": 540.0,
-    "produccion_anio_movil_GWh": 522.1,
-    "produccion_anio_movil_SNI_GWh": 522.1
+    "produccion_anio_movil_GWh": 506.3,
+    "produccion_anio_movil_SNI_GWh": 506.3
    },
    "Perú": {
     "potencia_nominal_total_MW": 110.0,
@@ -219,21 +219,21 @@
     }
    ],
    "calculo_hoy": {
-    "fecha": "2026-11-30",
-    "demanda_max_MW": 5106.96,
+    "fecha": "2026-12-01",
+    "demanda_max_MW": 5210.99,
     "potencia_nominal_SNI_MW": 7964.7,
     "importacion_nominal_MW": 650.0,
-    "margen_reserva_nominal_pct": 56.0,
-    "margen_reserva_nominal_con_importacion_pct": 68.7,
+    "margen_reserva_nominal_pct": 52.8,
+    "margen_reserva_nominal_con_importacion_pct": 65.3,
     "formula": "(potencia nominal SNI − demanda máxima del día) / demanda máxima del día",
     "advertencia": "Es un TECHO teórico: CENACE no publica la potencia DISPONIBLE diaria. La disponible real es menor por mantenimientos, térmicas indisponibles y, sobre todo, por falta de agua en las hidroeléctricas. No equivale a la reserva operativa de CENACE."
    }
   },
   "renovables": {
    "texto": "CENACE llama «R. no convencional» a eólica, solar, biomasa y biogás; la hidroeléctrica también es renovable pero se reporta aparte.",
-   "hoy_MWh": 362.0,
-   "hoy_pct": 0.36,
-   "renovable_total_incl_hidro_pct": 72.04,
+   "hoy_MWh": 440.0,
+   "hoy_pct": 0.43,
+   "renovable_total_incl_hidro_pct": 72.54,
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm"
   }
  }
