@@ -2,10 +2,10 @@
  "rotulo": "Estimación propia, no oficial",
  "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
  "coeficientes": {
-  "a": 463.304189133212,
-  "b_cota": -0.21112180445528247,
-  "b_ln_q7": -2.7294054569694746,
-  "b_ln_exp30": -1.423530779374051
+  "a": 463.33726815541416,
+  "b_cota": -0.21113947077309075,
+  "b_ln_q7": -2.7441483450374404,
+  "b_ln_exp30": -1.4100721359316266
  },
  "periodos_apagon": [
   {
@@ -25,32 +25,32 @@
   }
  ],
  "n_dias_apagon": 153,
- "n_entrenamiento": 1763,
+ "n_entrenamiento": 1764,
  "n_positivos": 243,
- "ajuste_hasta": "2026-11-02",
- "auc_en_muestra": 0.9774907948884557,
- "precision_cuando_p_mayor_20": 0.6749226006191951,
- "fecha_dato": "2026-12-02",
- "prob_hoy": 0.884,
- "cota_hoy": 2116.31,
- "q7_hoy": 32.18,
+ "ajuste_hasta": "2026-11-03",
+ "auc_en_muestra": 0.9774758321766869,
+ "precision_cuando_p_mayor_20": 0.6770186335403726,
+ "fecha_dato": "2026-12-03",
+ "prob_hoy": 0.852,
+ "cota_hoy": 2116.69,
+ "q7_hoy": 34.51,
  "exp30_hoy": 33.48,
  "primer_dia_mayor_50": {
   "seco": {
    "dias": 0,
-   "fecha": "2026-12-03"
+   "fecha": "2026-12-04"
   },
   "normal": {
    "dias": 0,
-   "fecha": "2026-12-03"
+   "fecha": "2026-12-04"
   },
   "humedo": {
    "dias": 0,
-   "fecha": "2026-12-03"
+   "fecha": "2026-12-04"
   },
   "actual": {
    "dias": 0,
-   "fecha": "2026-12-03"
+   "fecha": "2026-12-04"
   }
  },
  "horizonte_dias": 45,
@@ -59,16 +59,16 @@
   "cota": 2131.75,
   "q7": 40.43,
   "exp30": 36.88,
-  "prob_modelo_propio": 0.12,
+  "prob_modelo_propio": 0.119,
   "prob_coef_ecuanomia_con_nuestros_datos": 0.17,
   "prob_publicada_ecuanomia": 0.21,
   "fuente": "https://mazar.ecuanomia.com (data.json)"
  },
  "prob_max_45d": {
-  "seco": 0.9972,
-  "normal": 0.9068,
-  "humedo": 0.877,
-  "actual": 0.9306
+  "seco": 0.9967,
+  "normal": 0.8877,
+  "humedo": 0.8454,
+  "actual": 0.929
  },
  "limitaciones": [
   "Solo 3 crisis (2023, abril 2024, sep–dic 2024) para aprender: muy pocos eventos, la probabilidad es orientativa.",
