@@ -2,9 +2,9 @@
  "rotulo": "Estimación propia, no oficial",
  "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
  "coeficientes": {
-  "a": 463.3372681554141,
-  "b_cota": -0.21113947077309073,
-  "b_ln_q7": -2.744148345037439,
+  "a": 463.33726815541416,
+  "b_cota": -0.21113947077309075,
+  "b_ln_q7": -2.7441483450374404,
   "b_ln_exp30": -1.4100721359316266
  },
  "periodos_apagon": [
@@ -38,19 +38,19 @@
  "primer_dia_mayor_50": {
   "seco": {
    "dias": 0,
-   "fecha": "2026-12-04"
+   "fecha": "2026-12-05"
   },
   "normal": {
    "dias": 0,
-   "fecha": "2026-12-04"
+   "fecha": "2026-12-05"
   },
   "humedo": {
    "dias": 0,
-   "fecha": "2026-12-04"
+   "fecha": "2026-12-05"
   },
   "actual": {
    "dias": 0,
-   "fecha": "2026-12-04"
+   "fecha": "2026-12-05"
   }
  },
  "horizonte_dias": 45,
@@ -65,10 +65,10 @@
   "fuente": "https://mazar.ecuanomia.com (data.json)"
  },
  "prob_max_45d": {
-  "seco": 0.9967,
+  "seco": 0.9969,
   "normal": 0.8877,
-  "humedo": 0.8454,
-  "actual": 0.929
+  "humedo": 0.8352,
+  "actual": 0.9315
  },
  "limitaciones": [
   "Solo 3 crisis (2023, abril 2024, sep–dic 2024) para aprender: muy pocos eventos, la probabilidad es orientativa.",
