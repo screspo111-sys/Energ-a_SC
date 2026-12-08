@@ -2,10 +2,10 @@
  "rotulo": "Estimación propia, no oficial",
  "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
  "coeficientes": {
-  "a": 463.81296491131474,
-  "b_cota": -0.21136719732931517,
-  "b_ln_q7": -2.783734745570315,
-  "b_ln_exp30": -1.3748859267723457
+  "a": 463.9273721943877,
+  "b_cota": -0.21142535926815825,
+  "b_ln_q7": -2.799036774832504,
+  "b_ln_exp30": -1.3598800052722104
  },
  "periodos_apagon": [
   {
@@ -25,25 +25,22 @@
   }
  ],
  "n_dias_apagon": 153,
- "n_entrenamiento": 1767,
+ "n_entrenamiento": 1768,
  "n_positivos": 243,
- "ajuste_hasta": "2026-11-06",
- "auc_en_muestra": 0.9773392523465431,
- "precision_cuando_p_mayor_20": 0.6791277258566978,
- "fecha_dato": "2026-12-06",
- "prob_hoy": 0.287,
- "cota_hoy": 2121.02,
- "q7_hoy": 64.59,
- "exp30_hoy": 32.95,
+ "ajuste_hasta": "2026-11-07",
+ "auc_en_muestra": 0.9772866491263577,
+ "precision_cuando_p_mayor_20": 0.6749226006191951,
+ "fecha_dato": "2026-12-07",
+ "prob_hoy": 0.153,
+ "cota_hoy": 2122.72,
+ "q7_hoy": 74.03,
+ "exp30_hoy": 33.92,
  "primer_dia_mayor_50": {
   "seco": {
-   "dias": 8,
-   "fecha": "2026-12-15"
-  },
-  "normal": {
-   "dias": 13,
+   "dias": 12,
    "fecha": "2026-12-20"
   },
+  "normal": null,
   "humedo": null,
   "actual": null
  },
@@ -53,16 +50,16 @@
   "cota": 2131.75,
   "q7": 40.43,
   "exp30": 36.88,
-  "prob_modelo_propio": 0.116,
+  "prob_modelo_propio": 0.115,
   "prob_coef_ecuanomia_con_nuestros_datos": 0.17,
   "prob_publicada_ecuanomia": 0.21,
   "fuente": "https://mazar.ecuanomia.com (data.json)"
  },
  "prob_max_45d": {
-  "seco": 0.9668,
-  "normal": 0.5578,
-  "humedo": 0.319,
-  "actual": 0.341
+  "seco": 0.9282,
+  "normal": 0.3814,
+  "humedo": 0.1756,
+  "actual": 0.1805
  },
  "limitaciones": [
   "Solo 3 crisis (2023, abril 2024, sep–dic 2024) para aprender: muy pocos eventos, la probabilidad es orientativa.",
