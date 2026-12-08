@@ -1,33 +1,33 @@
 {
  "rotulo": "Datos públicos; SCADA preliminar de CENACE (sujeto a revisión)",
- "generado": "2026-12-08T03:15-05:00",
- "fecha_dia_operativo": "2026-12-03",
+ "generado": "2026-12-08T15:33-05:00",
+ "fecha_dia_operativo": "2026-12-06",
  "fuente_diaria": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
- "consultado": "2026-12-08T03:15:00-05:00",
+ "consultado": "2026-12-08T15:33:00-05:00",
  "generacion_MWh": {
   "hidraulica": {
-   "MWh": 72731.0,
-   "pct": 72.5
+   "MWh": 64575.0,
+   "pct": 72.09
   },
   "termica": {
-   "MWh": 26950.0,
-   "pct": 26.87,
+   "MWh": 24505.0,
+   "pct": 27.36,
    "detalle": {
-    "combustibles_liquidos_MCI_turbovapor": 23824.0,
-    "gas_natural": 3125.0
+    "combustibles_liquidos_MCI_turbovapor": 21976.0,
+    "gas_natural": 2529.0
    }
   },
   "renovable_no_convencional": {
-   "MWh": 520.0,
-   "pct": 0.52,
+   "MWh": 412.0,
+   "pct": 0.46,
    "nota": "CENACE publica a diario solo el total RNC (eólica+solar+biomasa+biogás)."
   },
   "desglose_RNC_estimado_dia_MWh": {
    "valores": {
-    "eolica": 193,
-    "fotovoltaica": 25,
-    "biomasa": 262,
-    "biogas": 40
+    "eolica": 153,
+    "fotovoltaica": 20,
+    "biomasa": 208,
+    "biogas": 31
    },
    "metodo": "Total RNC del día × participación de cada tecnología en 2026-09 (CENACE indicadores). ESTIMADO, no dato diario.",
    "mes_referencia": "2026-09",
@@ -50,21 +50,21 @@
     }
    }
   },
-  "importacion": 112.0,
-  "exportacion": 82.0,
-  "produccion_total_incl_importacion": 100313.0
+  "importacion": 90.0,
+  "exportacion": 122.0,
+  "produccion_total_incl_importacion": 89581.0
  },
  "demanda": {
-  "energia_MWh": 100231.0,
+  "energia_MWh": 89459.0,
   "definicion": "Producción total (incluye importación) − exportación",
-  "max_MW": 5095.1900000000005,
-  "hora_max": "19:30",
-  "min_MW": 3305.38
+  "max_MW": 4636.3,
+  "hora_max": "20:00",
+  "min_MW": 2901.31
  },
  "estatal_vs_privada": {
   "diario": {
-   "hidro_CELEC_identificada_MWh": 47470.0,
-   "pct_produccion": 47.32,
+   "hidro_CELEC_identificada_MWh": 39650.0,
+   "pct_produccion": 44.26,
    "centrales": [
     "Coca Codo",
     "Paute",
@@ -219,21 +219,21 @@
     }
    ],
    "calculo_hoy": {
-    "fecha": "2026-12-03",
-    "demanda_max_MW": 5095.1900000000005,
+    "fecha": "2026-12-06",
+    "demanda_max_MW": 4636.3,
     "potencia_nominal_SNI_MW": 7964.7,
     "importacion_nominal_MW": 650.0,
-    "margen_reserva_nominal_pct": 56.3,
-    "margen_reserva_nominal_con_importacion_pct": 69.1,
+    "margen_reserva_nominal_pct": 71.8,
+    "margen_reserva_nominal_con_importacion_pct": 85.8,
     "formula": "(potencia nominal SNI − demanda máxima del día) / demanda máxima del día",
     "advertencia": "Es un TECHO teórico: CENACE no publica la potencia DISPONIBLE diaria. La disponible real es menor por mantenimientos, térmicas indisponibles y, sobre todo, por falta de agua en las hidroeléctricas. No equivale a la reserva operativa de CENACE."
    }
   },
   "renovables": {
    "texto": "CENACE llama «R. no convencional» a eólica, solar, biomasa y biogás; la hidroeléctrica también es renovable pero se reporta aparte.",
-   "hoy_MWh": 520.0,
-   "hoy_pct": 0.52,
-   "renovable_total_incl_hidro_pct": 73.02,
+   "hoy_MWh": 412.0,
+   "hoy_pct": 0.46,
+   "renovable_total_incl_hidro_pct": 72.55,
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm"
   }
  }
