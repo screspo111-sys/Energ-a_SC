@@ -1,16 +1,16 @@
 {
-  "updated_at_local": "2026-12-10 22:33:24 -05",
-  "n_rows": 13975,
+  "updated_at_local": "2026-12-11 15:58:47 -05",
+  "n_rows": 14061,
   "csv": "data/generacion_unificada.csv",
   "parquet": "data/generacion_unificada.parquet",
   "meta_json": "data/collect_meta.json",
   "sources": {
     "CELEC_SUR_ORDS": {
-      "n_rows": 1670,
+      "n_rows": 1755,
       "requests_ok": 75,
       "requests_total": 75,
       "fecha_min": "2026-11-27T01:00:00-05:00",
-      "fecha_max": "2026-12-10T22:00:00-05:00",
+      "fecha_max": "2026-12-11T15:00:00-05:00",
       "failures": [],
       "plants": [
         "MAZAR",
@@ -50,9 +50,9 @@
       "reason": "Page is Plotly-embedded (binary y/customdata); no stable public tabular API. Skipped numeric ingest; HTML snapshot optional.",
       "errors": [],
       "http_status": 200,
-      "bytes": 266516,
-      "sha256": "aaefcda054575a352a91123f4e90ff21e9f9dbeee037fca4ab2d0ee977afc8ed",
-      "fetched_at_local": "2026-12-10T22:33:24-05:00",
+      "bytes": 266679,
+      "sha256": "334af3eb83b279059d1eda9b07c70ab54b8e71bb19ab3f7e3e254470bff0e18d",
+      "fetched_at_local": "2026-12-11T15:58:46-05:00",
       "n_rows": 1
     }
   },
