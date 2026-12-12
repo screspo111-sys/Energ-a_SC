@@ -1,7 +1,7 @@
 {
  "titulo": "Días estimados hasta que Mazar llegue a la cota crítica (2115 m s.n.m.)",
  "rotulo": "Estimación propia, no oficial",
- "generado": "2026-12-11T15:59-05:00",
+ "generado": "2026-12-12T06:12-05:00",
  "escenario_kpi": "actual",
  "dias": null,
  "fecha": null,
@@ -11,7 +11,7 @@
  "fecha_2115": null,
  "dias_mazar_min": null,
  "fecha_mazar_min": null,
- "dias_deficit": 80,
+ "dias_deficit": 79,
  "fecha_deficit": "2027-03-01",
  "semaforo": "verde",
  "regla_semaforo": "Color según los días hasta que Mazar llegue a 2115 m (escenario caudal actual). Verde >60 d, amarillo 30–60 d, rojo <30 d.",
@@ -28,8 +28,8 @@
   "fecha_2115": null,
   "primer_dia_prob_mayor_50": {
    "seco": {
-    "dias": 18,
-    "fecha": "2026-12-29"
+    "dias": 19,
+    "fecha": "2026-12-31"
    },
    "normal": null,
    "humedo": null,
@@ -40,10 +40,10 @@
   "rotulo": "Estimación propia, no oficial",
   "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
   "coeficientes": {
-   "a": 464.03781030853787,
-   "b_cota": -0.21152259784475036,
-   "b_ln_q7": -2.838246839188087,
-   "b_ln_exp30": -1.3042534989810581
+   "a": 463.9007351407514,
+   "b_cota": -0.21147994377446894,
+   "b_ln_q7": -2.8506409664281036,
+   "b_ln_exp30": -1.2828516816968931
   },
   "periodos_apagon": [
    {
@@ -63,20 +63,20 @@
    }
   ],
   "n_dias_apagon": 153,
-  "n_entrenamiento": 1771,
+  "n_entrenamiento": 1772,
   "n_positivos": 243,
-  "ajuste_hasta": "2026-11-10",
-  "auc_en_muestra": 0.9770107512981276,
-  "precision_cuando_p_mayor_20": 0.6707692307692308,
-  "fecha_dato": "2026-12-10",
-  "prob_hoy": 0.022,
-  "cota_hoy": 2127.45,
-  "q7_hoy": 99.2,
-  "exp30_hoy": 39.32,
+  "ajuste_hasta": "2026-11-11",
+  "auc_en_muestra": 0.9769019800994222,
+  "precision_cuando_p_mayor_20": 0.6687116564417178,
+  "fecha_dato": "2026-12-11",
+  "prob_hoy": 0.015,
+  "cota_hoy": 2128.11,
+  "q7_hoy": 104.66,
+  "exp30_hoy": 41.77,
   "primer_dia_mayor_50": {
    "seco": {
-    "dias": 18,
-    "fecha": "2026-12-29"
+    "dias": 19,
+    "fecha": "2026-12-31"
    },
    "normal": null,
    "humedo": null,
@@ -88,16 +88,16 @@
    "cota": 2131.75,
    "q7": 40.43,
    "exp30": 36.88,
-   "prob_modelo_propio": 0.111,
+   "prob_modelo_propio": 0.109,
    "prob_coef_ecuanomia_con_nuestros_datos": 0.17,
    "prob_publicada_ecuanomia": 0.21,
    "fuente": "https://mazar.ecuanomia.com (data.json)"
   },
   "prob_max_45d": {
-   "seco": 0.6274,
-   "normal": 0.1081,
-   "humedo": 0.0263,
-   "actual": 0.0235
+   "seco": 0.6002,
+   "normal": 0.0936,
+   "humedo": 0.0176,
+   "actual": 0.0161
   },
   "limitaciones": [
    "Solo 3 crisis (2023, abril 2024, sep–dic 2024) para aprender: muy pocos eventos, la probabilidad es orientativa.",
@@ -106,18 +106,18 @@
   ]
  },
  "estado_actual": {
-  "fecha_hidro": "2026-12-10",
-  "cota_mazar": 2127.45,
+  "fecha_hidro": "2026-12-11",
+  "cota_mazar": 2128.11,
   "cota_critica": 2115.0,
   "cota_min": 2098.0,
   "cota_max": 2153.0,
-  "volumen_util_restante_hm3": 141.3,
-  "volumen_sobre_2115_hm3": 65.7,
-  "afluente_mazar_dia_m3s": 65.3,
-  "afluente_mazar_7d_m3s": 99.2,
-  "afluente_mazar_14d_m3s": 66.9,
-  "turbinado_mazar_14d_m3s": 21.0,
-  "tendencia_cota_m_dia_14d": 0.866,
+  "volumen_util_restante_hm3": 147.9,
+  "volumen_sobre_2115_hm3": 72.2,
+  "afluente_mazar_dia_m3s": 96.4,
+  "afluente_mazar_7d_m3s": 104.7,
+  "afluente_mazar_14d_m3s": 71.9,
+  "turbinado_mazar_14d_m3s": 22.9,
+  "tendencia_cota_m_dia_14d": 1.029,
   "dias_a_min_por_tendencia": null,
   "dias_a_2115_por_tendencia": null,
   "fecha_cenace": "2026-12-10",
@@ -130,12 +130,12 @@
  "escenarios": {
   "actual": {
    "nombre": "Caudal actual",
-   "desc": "Afluente Mazar = media últimos 14 d (66.9 m³/s); resto hidro = nivel actual",
+   "desc": "Afluente Mazar = media últimos 14 d (71.9 m³/s); resto hidro = nivel actual",
    "dias_2115": null,
    "fecha_2115": null,
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 80,
+   "dias_deficit": 79,
    "fecha_deficit": "2027-03-01"
   },
   "seco": {
@@ -145,8 +145,8 @@
    "fecha_2115": null,
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 4,
-   "fecha_deficit": "2026-12-15"
+   "dias_deficit": 5,
+   "fecha_deficit": "2026-12-17"
   },
   "estiaje_2024": {
    "nombre": "Réplica estiaje 2024",
@@ -155,8 +155,8 @@
    "fecha_2115": null,
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 4,
-   "fecha_deficit": "2026-12-15"
+   "dias_deficit": 5,
+   "fecha_deficit": "2026-12-17"
   },
   "normal": {
    "nombre": "Normal (P50)",
@@ -166,7 +166,7 @@
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
    "dias_deficit": 5,
-   "fecha_deficit": "2026-12-16"
+   "fecha_deficit": "2026-12-17"
   },
   "humedo": {
    "nombre": "Húmedo (P85)",
@@ -175,8 +175,8 @@
    "fecha_2115": null,
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 9,
-   "fecha_deficit": "2026-12-20"
+   "dias_deficit": 10,
+   "fecha_deficit": "2026-12-22"
   }
  },
  "referencia_externa": {
@@ -220,7 +220,7 @@
   },
   {
    "clave": "k_molino_sopladora",
-   "valor": 237.68612774914786,
+   "valor": 237.65845121662264,
    "unidad": "MWh/día por m3/s",
    "tipo": "ESTIMADO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
@@ -228,7 +228,7 @@
   },
   {
    "clave": "turbinado_mazar_politica",
-   "valor": 21.015200953357645,
+   "valor": 22.942843824753812,
    "unidad": "m3/s",
    "tipo": "SUPUESTO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
@@ -244,11 +244,11 @@
   },
   {
    "clave": "caudal_afluente_mazar_actual",
-   "valor": 66.85341833294125,
+   "valor": 71.94026332570911,
    "unidad": "m3/s",
    "tipo": "DATO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
-   "nota": "Promedio 2026-11-27–2026-12-10"
+   "nota": "Promedio 2026-11-28–2026-12-11"
   },
   {
    "clave": "resto_hidro_actual",
@@ -360,7 +360,7 @@
    "unidad": "-",
    "tipo": "ESTIMADO",
    "fuente": "modelo/logit_coeficientes.json",
-   "nota": "Regresión logística ajustada con 1771 días (243 positivos) hasta 2026-11-10; mismo diseño que Ecuanomía. Solo 3 crisis: orientativo."
+   "nota": "Regresión logística ajustada con 1772 días (243 positivos) hasta 2026-11-11; mismo diseño que Ecuanomía. Solo 3 crisis: orientativo."
   }
  ],
  "fuentes": [
