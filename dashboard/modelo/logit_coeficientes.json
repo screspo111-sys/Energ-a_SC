@@ -2,9 +2,9 @@
  "rotulo": "Estimación propia, no oficial",
  "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
  "coeficientes": {
-  "a": 462.0997032392704,
-  "b_cota": -0.2107158468572992,
-  "b_ln_q7": -2.8997220084943685,
+  "a": 462.0997032392706,
+  "b_cota": -0.21071584685729927,
+  "b_ln_q7": -2.89972200849437,
   "b_ln_exp30": -1.1990342758489996
  },
  "periodos_apagon": [
@@ -33,7 +33,7 @@
  "fecha_dato": "2026-12-14",
  "prob_hoy": 0.018,
  "cota_hoy": 2129.22,
- "q7_hoy": 81.71,
+ "q7_hoy": 81.75,
  "exp30_hoy": 50.22,
  "primer_dia_mayor_50": {
   "seco": null,
@@ -53,8 +53,8 @@
   "fuente": "https://mazar.ecuanomia.com (data.json)"
  },
  "prob_max_45d": {
-  "seco": 0.455,
-  "normal": 0.048,
+  "seco": 0.4544,
+  "normal": 0.0479,
   "humedo": 0.0223,
   "actual": 0.0223
  },
