@@ -1,6 +1,6 @@
 # Ecuador — generación unificada
 
-Última actualización (local America/Guayaquil): **2026-12-19 13:30:50 -05**
+Última actualización (local America/Guayaquil): **2026-12-19 17:12:45 -05**
 
 ## Archivos
 
@@ -24,22 +24,6 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
 
 ```json
 {
-  "CELEC_SUR_ORDS": {
-    "n_rows": 1745,
-    "requests_ok": 75,
-    "requests_total": 75,
-    "fecha_min": "2026-12-05T01:00:00-05:00",
-    "fecha_max": "2026-12-19T13:00:00-05:00",
-    "failures": [],
-    "plants": [
-      "MAZAR",
-      "MOLINO",
-      "SOPLADORA",
-      "MSF",
-      "CELEC_SUR"
-    ],
-    "days": 14
-  },
   "CENACE_indicadores": {
     "fuente": "CENACE_indicadores",
     "url": "https://www.cenace.gob.ec/wp-content/plugins/ez-addons/data/indicadores.xlsx",
@@ -69,15 +53,15 @@ Columnas: fecha_hora_local, fecha_hora_utc, granularidad, ambito, codigo_planta,
     "reason": "Page is Plotly-embedded (binary y/customdata); no stable public tabular API. Skipped numeric ingest; HTML snapshot optional.",
     "errors": [],
     "http_status": 200,
-    "bytes": 266409,
-    "sha256": "386a80cff8b60a9704444707077080ab5d400529056c898ab90bcbc9ac11d200",
-    "fetched_at_local": "2026-12-19T13:30:50-05:00",
+    "bytes": 266668,
+    "sha256": "e299fca567c872a93b82fa22cab9647af5e72bb37de1103136517d5af0ee05b6",
+    "fetched_at_local": "2026-12-19T17:12:45-05:00",
     "n_rows": 1
   }
 }
 ```
 
-Total filas unificadas: **15032**
+Total filas unificadas: **15033**
 
 ## Refresh diario
 
