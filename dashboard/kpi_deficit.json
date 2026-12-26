@@ -1,7 +1,7 @@
 {
  "titulo": "Días estimados hasta que Mazar llegue a la cota crítica (2115 m s.n.m.)",
  "rotulo": "Estimación propia, no oficial",
- "generado": "2026-12-26T00:58-05:00",
+ "generado": "2026-12-26T08:10-05:00",
  "escenario_kpi": "actual",
  "dias": null,
  "fecha": null,
@@ -42,8 +42,8 @@
   "coeficientes": {
    "a": 434.31898756851155,
    "b_cota": -0.1982739716810758,
-   "b_ln_q7": -3.039122090072709,
-   "b_ln_exp30": -0.760904291434725
+   "b_ln_q7": -3.0391220900727105,
+   "b_ln_exp30": -0.7609042914347246
   },
   "periodos_apagon": [
    {
@@ -220,7 +220,7 @@
   },
   {
    "clave": "k_molino_sopladora",
-   "valor": 237.1416312316942,
+   "valor": 237.14163199133154,
    "unidad": "MWh/día por m3/s",
    "tipo": "ESTIMADO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
@@ -228,7 +228,7 @@
   },
   {
    "clave": "turbinado_mazar_politica",
-   "valor": 50.92528411410659,
+   "valor": 50.92524918333282,
    "unidad": "m3/s",
    "tipo": "SUPUESTO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
@@ -244,7 +244,7 @@
   },
   {
    "clave": "caudal_afluente_mazar_actual",
-   "valor": 63.84058251809524,
+   "valor": 63.840582518125004,
    "unidad": "m3/s",
    "tipo": "DATO",
    "fuente": "https://generacioncsr.celec.gob.ec/graficasproduccion/ (ORDS generacioncsr.celec.gob.ec:8443/ords/csr)",
