@@ -2,10 +2,10 @@
  "rotulo": "Estimación propia, no oficial",
  "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
  "coeficientes": {
-  "a": 426.2122117921381,
-  "b_cota": -0.19460547304747652,
-  "b_ln_q7": -3.0429358958403867,
-  "b_ln_exp30": -0.683810746905854
+  "a": 422.0254260774762,
+  "b_cota": -0.1927120455580231,
+  "b_ln_q7": -3.036900326527684,
+  "b_ln_exp30": -0.6503087960911782
  },
  "periodos_apagon": [
   {
@@ -25,20 +25,20 @@
   }
  ],
  "n_dias_apagon": 153,
- "n_entrenamiento": 1788,
+ "n_entrenamiento": 1789,
  "n_positivos": 243,
- "ajuste_hasta": "2026-11-27",
- "auc_en_muestra": 0.9726956730192976,
- "precision_cuando_p_mayor_20": 0.6432748538011696,
- "fecha_dato": "2026-12-27",
- "prob_hoy": 0.014,
- "cota_hoy": 2130.51,
- "q7_hoy": 74.72,
- "exp30_hoy": 57.13,
+ "ajuste_hasta": "2026-11-28",
+ "auc_en_muestra": 0.9723646314130718,
+ "precision_cuando_p_mayor_20": 0.6395348837209303,
+ "fecha_dato": "2026-12-28",
+ "prob_hoy": 0.023,
+ "cota_hoy": 2130.99,
+ "q7_hoy": 60.9,
+ "exp30_hoy": 57.03,
  "primer_dia_mayor_50": {
   "seco": {
-   "dias": 18,
-   "fecha": "2027-01-15"
+   "dias": 19,
+   "fecha": "2027-01-17"
   },
   "normal": null,
   "humedo": null,
@@ -50,16 +50,16 @@
   "cota": 2131.75,
   "q7": 40.43,
   "exp30": 36.88,
-  "prob_modelo_propio": 0.086,
+  "prob_modelo_propio": 0.085,
   "prob_coef_ecuanomia_con_nuestros_datos": 0.17,
   "prob_publicada_ecuanomia": 0.21,
   "fuente": "https://mazar.ecuanomia.com (data.json)"
  },
  "prob_max_45d": {
-  "seco": 0.9009,
-  "normal": 0.1319,
-  "humedo": 0.0275,
-  "actual": 0.0285
+  "seco": 0.8922,
+  "normal": 0.122,
+  "humedo": 0.0305,
+  "actual": 0.031
  },
  "limitaciones": [
   "Solo 3 crisis (2023, abril 2024, sep–dic 2024) para aprender: muy pocos eventos, la probabilidad es orientativa.",

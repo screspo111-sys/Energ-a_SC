@@ -1,35 +1,35 @@
 {
- "generado": "2026-12-28T21:28-05:00",
+ "generado": "2026-12-29T06:03-05:00",
  "nota": "Lecturas horarias SCADA CELEC SUR (pointValues); día en curso parcial",
  "series": {
   "MAZAR_caudal_m3s": {
-   "fecha_hora_local": "2026-12-28T21:00:00-05:00",
-   "valor": 45.587,
-   "promedio_horas_disponibles": 43.717,
-   "n_horas": 21,
+   "fecha_hora_local": "2026-12-29T05:00:00-05:00",
+   "valor": 95.088,
+   "promedio_horas_disponibles": 90.754,
+   "n_horas": 5,
    "cierre_ultimo_dia_completo": {
-    "fecha_hora_local": "2026-12-27T23:00:00-05:00",
-    "valor": 54.225
+    "fecha_hora_local": "2026-12-28T23:00:00-05:00",
+    "valor": 48.301
    }
   },
   "MAZAR_cota_msnm": {
-   "fecha_hora_local": "2026-12-28T21:00:00-05:00",
-   "valor": 2130.695,
-   "promedio_horas_disponibles": 2131.025,
-   "n_horas": 21,
+   "fecha_hora_local": "2026-12-29T05:00:00-05:00",
+   "valor": 2131.09,
+   "promedio_horas_disponibles": 2130.974,
+   "n_horas": 5,
    "cierre_ultimo_dia_completo": {
-    "fecha_hora_local": "2026-12-27T23:00:00-05:00",
-    "valor": 2130.904
+    "fecha_hora_local": "2026-12-28T23:00:00-05:00",
+    "valor": 2130.754
    }
   },
   "CUENCA_PAUTE_caudal_m3s": {
-   "fecha_hora_local": "2026-12-28T21:00:00-05:00",
-   "valor": 67.089,
-   "promedio_horas_disponibles": 64.96,
-   "n_horas": 21,
+   "fecha_hora_local": "2026-12-29T05:00:00-05:00",
+   "valor": 124.357,
+   "promedio_horas_disponibles": 97.167,
+   "n_horas": 5,
    "cierre_ultimo_dia_completo": {
-    "fecha_hora_local": "2026-12-27T23:00:00-05:00",
-    "valor": 71.521
+    "fecha_hora_local": "2026-12-28T23:00:00-05:00",
+    "valor": 63.607
    }
   }
  }
