@@ -16404,3 +16404,12 @@ fecha,central,metrica,valor,origen
 2026-12-29,MSF,cota_msnm,788.6845833333333,CELEC_promedio_diario
 2026-12-29,SOPLADORA,caudal_m3s,61.66591785789473,CELEC_promedio_diario
 2026-12-29,SOPLADORA,cota_msnm,1314.7648569708333,CELEC_promedio_diario
+2026-12-30,CUENCA_PAUTE,caudal_m3s,67.63319583333333,CELEC_promedio_diario
+2026-12-30,MAZAR,caudal_m3s,44.28584851916667,CELEC_promedio_diario
+2026-12-30,MAZAR,cota_msnm,2130.66875,CELEC_promedio_diario
+2026-12-30,MOLINO,caudal_m3s,88.447472375,CELEC_promedio_diario
+2026-12-30,MOLINO,cota_msnm,1987.0180734375,CELEC_promedio_diario
+2026-12-30,MSF,caudal_m3s,71.42009844583333,CELEC_promedio_diario
+2026-12-30,MSF,cota_msnm,791.4420833333334,CELEC_promedio_diario
+2026-12-30,SOPLADORA,caudal_m3s,76.61283455,CELEC_promedio_diario
+2026-12-30,SOPLADORA,cota_msnm,1315.0291086791667,CELEC_promedio_diario
