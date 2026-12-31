@@ -1229,22 +1229,22 @@ fecha,componente,valor,unidad,fuente,url,consultado
 2026-12-28,importacion,158.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T11:10:00-05:00
 2026-12-28,produccion_total,108142.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T11:10:00-05:00
 2026-12-28,termica_max_MW_media_hora,1287.7,MW,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T11:10:00-05:00
-2026-12-29,Agoyán,1848.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Coca Codo,23279.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Delsitanisagua,4165.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Gas Natural,3179.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Mazar,1893.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Minas San Francisco,4779.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Otras Hidro,23716.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Paute,6584.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Renovable,661.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,San Francisco,2647.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Sopladora,3821.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,TOTAL_hidraulica,72732.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,TOTAL_renovable_no_conv,661.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,TOTAL_termica,29241.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,Térmica,26062.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,exportacion,107.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,importacion,115.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,produccion_total,102749.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
-2026-12-29,termica_max_MW_media_hora,1304.04,MW,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T17:09:00-05:00
+2026-12-29,Agoyán,1848.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Coca Codo,23279.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Delsitanisagua,4165.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Gas Natural,3179.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Mazar,1893.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Minas San Francisco,4779.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Otras Hidro,23716.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Paute,6584.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Renovable,661.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,San Francisco,2647.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Sopladora,3821.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,TOTAL_hidraulica,72732.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,TOTAL_renovable_no_conv,661.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,TOTAL_termica,29241.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,Térmica,26062.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,exportacion,107.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,importacion,115.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,produccion_total,102749.0,MWh,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00
+2026-12-29,termica_max_MW_media_hora,1304.04,MW,CENACE Información Operativa (diaria),https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm,2026-12-30T21:46:00-05:00

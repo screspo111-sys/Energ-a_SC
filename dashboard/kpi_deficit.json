@@ -1,7 +1,7 @@
 {
  "titulo": "Días estimados hasta que Mazar llegue a la cota crítica (2115 m s.n.m.)",
  "rotulo": "Estimación propia, no oficial",
- "generado": "2026-12-30T17:09-05:00",
+ "generado": "2026-12-30T21:46-05:00",
  "escenario_kpi": "actual",
  "dias": null,
  "fecha": null,
@@ -40,10 +40,10 @@
   "rotulo": "Estimación propia, no oficial",
   "metodo": "Regresión logística (IRLS, L2 mínima) sobre cota Mazar, ln(afluente media 7 d), ln(mediana histórica del afluente de los 30 días siguientes, ±7 días del día del año). Etiqueta = apagones generalizados ese día o en los 30 siguientes.",
   "coeficientes": {
-   "a": 417.54124286940464,
-   "b_cota": -0.1906774640331558,
+   "a": 417.5412428694048,
+   "b_cota": -0.19067746403315589,
    "b_ln_q7": -3.02810853476543,
-   "b_ln_exp30": -0.6198556929391975
+   "b_ln_exp30": -0.619855692939199
   },
   "periodos_apagon": [
    {
