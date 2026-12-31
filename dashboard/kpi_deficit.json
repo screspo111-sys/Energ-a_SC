@@ -1,7 +1,7 @@
 {
  "titulo": "Días estimados hasta que Mazar llegue a la cota crítica (2115 m s.n.m.)",
  "rotulo": "Estimación propia, no oficial",
- "generado": "2026-12-31T06:01-05:00",
+ "generado": "2026-12-31T13:49-05:00",
  "escenario_kpi": "actual",
  "dias": null,
  "fecha": null,
@@ -11,8 +11,8 @@
  "fecha_2115": null,
  "dias_mazar_min": null,
  "fecha_mazar_min": null,
- "dias_deficit": 107,
- "fecha_deficit": "2027-04-17",
+ "dias_deficit": 72,
+ "fecha_deficit": "2027-03-13",
  "semaforo": "verde",
  "regla_semaforo": "Color según los días hasta que Mazar llegue a 2115 m (escenario caudal actual). Verde >60 d, amarillo 30–60 d, rojo <30 d.",
  "semaforo_prudente": "amarillo",
@@ -42,8 +42,8 @@
   "coeficientes": {
    "a": 412.8943386000497,
    "b_cota": -0.18856797743391654,
-   "b_ln_q7": -3.0151009369938486,
-   "b_ln_exp30": -0.59219626530326
+   "b_ln_q7": -3.0151009369938495,
+   "b_ln_exp30": -0.5921962653032591
   },
   "periodos_apagon": [
    {
@@ -120,11 +120,11 @@
   "tendencia_cota_m_dia_14d": 0.325,
   "dias_a_min_por_tendencia": null,
   "dias_a_2115_por_tendencia": null,
-  "fecha_cenace": "2026-12-29",
-  "demanda_base_MWh_dia": 103420,
-  "termica_actual_MWh_dia": 29241,
+  "fecha_cenace": "2026-12-30",
+  "demanda_base_MWh_dia": 103415,
+  "termica_actual_MWh_dia": 29534,
   "termica_max_supuesta_MWh_dia": 33270,
-  "holgura_termica_MWh_dia": 4029,
+  "holgura_termica_MWh_dia": 3736,
   "demanda_punta_max_MW": 5655.780000000001
  },
  "escenarios": {
@@ -135,8 +135,8 @@
    "fecha_2115": null,
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 107,
-   "fecha_deficit": "2027-04-17"
+   "dias_deficit": 72,
+   "fecha_deficit": "2027-03-13"
   },
   "seco": {
    "nombre": "Seco (P10)",
@@ -145,8 +145,8 @@
    "fecha_2115": "2027-02-14",
    "dias_mazar_min": 108,
    "fecha_mazar_min": "2027-04-18",
-   "dias_deficit": 10,
-   "fecha_deficit": "2027-01-10"
+   "dias_deficit": 9,
+   "fecha_deficit": "2027-01-09"
   },
   "estiaje_2024": {
    "nombre": "Réplica estiaje 2024",
@@ -175,8 +175,8 @@
    "fecha_2115": null,
    "dias_mazar_min": null,
    "fecha_mazar_min": null,
-   "dias_deficit": 80,
-   "fecha_deficit": "2027-03-21"
+   "dias_deficit": 79,
+   "fecha_deficit": "2027-03-20"
   }
  },
  "referencia_externa": {
@@ -252,11 +252,11 @@
   },
   {
    "clave": "resto_hidro_actual",
-   "valor": 60434.0,
+   "valor": 57814.0,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
-   "nota": "Hidráulica SNI − Paute − Sopladora − Mazar, día 2026-12-29 (incluye Coca Codo 23279 MWh)"
+   "nota": "Hidráulica SNI − Paute − Sopladora − Mazar, día 2026-12-30 (incluye Coca Codo 21019 MWh)"
   },
   {
    "clave": "resto_hidro_mensual_hist",
@@ -276,11 +276,11 @@
   },
   {
    "clave": "termica_actual",
-   "valor": 29241.0,
+   "valor": 29534.0,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
-   "nota": "día 2026-12-29"
+   "nota": "día 2026-12-30"
   },
   {
    "clave": "importacion_disponible",
@@ -292,7 +292,7 @@
   },
   {
    "clave": "renovable_no_conv",
-   "valor": 661.0,
+   "valor": 524.0,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
@@ -300,7 +300,7 @@
   },
   {
    "clave": "minas_san_francisco",
-   "valor": 4779.0,
+   "valor": 4957.0,
    "unidad": "MWh/día",
    "tipo": "DATO (incluido en resto hidro)",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
@@ -308,11 +308,11 @@
   },
   {
    "clave": "demanda_base",
-   "valor": 103419.62068965517,
+   "valor": 103414.76666666666,
    "unidad": "MWh/día",
    "tipo": "DATO",
    "fuente": "https://www.cenace.gob.ec/info-operativa/InformacionOperativa.htm",
-   "nota": "Media del mes a la fecha (hasta 2026-12-29), producción − exportación"
+   "nota": "Media del mes a la fecha (hasta 2026-12-30), producción − exportación"
   },
   {
    "clave": "estacionalidad_demanda",
@@ -324,7 +324,7 @@
   },
   {
    "clave": "crecimiento_demanda_anual",
-   "valor": 0.15584087280939407,
+   "valor": 0.15578662315995362,
    "unidad": "fracción/año",
    "tipo": "ESTIMADO",
    "fuente": "CENACE Info Operativa vs indicadores",
